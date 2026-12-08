@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repo has moved to [CrimsonCowLabs/el-dorado](https://github.com/CrimsonCowLabs/el-dorado)** and is being rebranded as El Dorado. This copy is archived. Its open issues were recreated there, and its closed issues stay here for history.
+
 <div align="center">
 
 # OpenTerminal
